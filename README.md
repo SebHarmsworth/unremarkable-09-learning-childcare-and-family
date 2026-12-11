@@ -2,6 +2,8 @@
 
 A fictional starting point for the learning, childcare and family design family. Everything about Paperbark Learning Rooms is made up: replace it all before you publish.
 
+<p align="center"><strong><a href="https://sebharmsworth.github.io/unremarkable-09-learning-childcare-and-family/">View the live demo</a></strong> · <a href="https://github.com/SebHarmsworth/unremarkable-09-learning-childcare-and-family/generate">Use this template</a></p>
+
 <p align="center">
   <img src="docs/screenshots/desktop.png" alt="Paperbark Learning Rooms home page on a laptop" width="72%">
   <img src="docs/screenshots/phone.png" alt="Paperbark Learning Rooms home page on a phone" width="22%">
