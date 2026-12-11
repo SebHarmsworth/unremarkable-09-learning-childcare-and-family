@@ -1,0 +1,73 @@
+{
+  "name": "Paperbark Learning Rooms",
+  "tagline": "Small-group learning with room to ask questions",
+  "description": "Explore the sessions and enquire about a first visit.",
+  "theme": {
+    "preset": "friendly-readable"
+  },
+  "header_layout": "standard",
+  "footer_layout": "columns",
+  "mobile_call_bar": false,
+  "nav": [
+    {
+      "label": "Explore",
+      "children": [
+        {
+          "label": "Courses",
+          "link": "/courses/"
+        },
+        {
+          "label": "Fees",
+          "link": "/fees/"
+        },
+        {
+          "label": "Admissions",
+          "link": "/admissions/"
+        },
+        {
+          "label": "Term dates",
+          "link": "/term-dates/"
+        }
+      ]
+    },
+    {
+      "label": "Policies and inspection",
+      "link": "/policies-and-inspection/"
+    },
+    {
+      "label": "About",
+      "link": "/about/"
+    },
+    {
+      "label": "Contact",
+      "link": "/contact/"
+    }
+  ],
+  "main_action": {
+    "label": "Ask about joining",
+    "link": "/admissions/"
+  },
+  "contact": {},
+  "footer": {
+    "text": "Paperbark Learning Rooms is a fictional example.",
+    "columns": [
+      {
+        "title": "Site information",
+        "links": [
+          {
+            "label": "Privacy",
+            "link": "/privacy/"
+          },
+          {
+            "label": "Terms",
+            "link": "/terms/"
+          },
+          {
+            "label": "Accessibility",
+            "link": "/accessibility/"
+          }
+        ]
+      }
+    ]
+  }
+}
